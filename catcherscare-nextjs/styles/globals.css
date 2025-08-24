@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-teal: #2CA6A4;
+  --brand-navy: #1D2D50;
+}
+
+body { @apply bg-sky-50 text-slate-900; }
+.container { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.btn { @apply px-5 py-3 rounded-xl font-semibold; }
+.btn-primary { @apply bg-brand-navy text-white hover:opacity-95; }
+.btn-secondary { @apply bg-white text-slate-900 hover:bg-sky-50; }
+.card { @apply bg-white rounded-2xl shadow-sm; }
